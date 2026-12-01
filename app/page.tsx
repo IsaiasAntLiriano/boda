@@ -445,8 +445,8 @@ export default function Page() {
               </div>
             </details>
             <details>
-              <summary>Regalos para el hogar</summary>
-              <div className="gift-links gift-links-accordion"><a href="https://listaderegalos.casacuesta.com/Event/MariaMabel-IsaiasAntonio?utm_source=share" target="_blank" rel="noreferrer">Casa Cuesta <ExternalLink aria-hidden="true" /></a><a href="https://www.myregistry.com/wedding-registry/mar-a-mabel-collado-exp-sito-and-isa-as-antonio-liriano-madera-santo-domingo-/5631853" target="_blank" rel="noreferrer">Corripio o Amazon <ExternalLink aria-hidden="true" /></a></div>
+              <summary>Lista de bodas</summary>
+              <div className="gift-links gift-links-accordion"><a href="https://www.myregistry.com/wedding-registry/mar-a-mabel-collado-exp-sito-and-isa-as-antonio-liriano-madera-santo-domingo-/5631853" target="_blank" rel="noreferrer">Ver lista en MyRegistry <ExternalLink aria-hidden="true" /></a></div>
             </details>
           </div>
         </div>

@@ -457,7 +457,6 @@ export default function Page() {
         <div className="rsvp-card rsvp-card-soft">
           <div className="rsvp-header">
             <h2 id="rsvp-title" className="rsvp-script-title">CONFIRMACIÓN DE ASISTENCIA</h2>
-            <p className="section-copy"> Favor confirmar su asistencia antes del 2 de diciembre de 2026</p>
           </div>
           {loadingGuest ? <p className="rsvp-status">Cargando tu invitación...</p> : !guest ? <p className="invalid-invitation">Usa el enlace personal que te enviamos para confirmar.</p> : (
             <form onSubmit={submit} className="rsvp-form rsvp-form-redesigned" noValidate>
